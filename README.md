@@ -53,8 +53,7 @@ I focus on **high-performance backend services**, **developer & AI agent tooling
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=TonPC64&show_icons=true&hide_border=true" alt="TonPC64's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TonPC64&layout=compact&hide_border=true" alt="TonPC64's top languages" />
+  <img src="https://streak-stats.demolab.com?user=TonPC64&hide_border=true" alt="TonPC64's GitHub streak stats" />
 </p>
 
 ---
