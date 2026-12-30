@@ -15,7 +15,7 @@ I focus on **high-performance backend services**, **developer & AI agent tooling
 | Project | Highlights | Stack | Links |
 | --- | --- | --- | --- |
 | [**vixel**](https://github.com/TonPC64/vixel) | Fast, low-memory Pure-Rust HTTP image processing server, signed CDN proxy, and CLI (SIMD + scaled IDCT, WebP/AVIF, 15MB multi-arch Docker) | Rust | [Docs / Demo](https://tonpc64.github.io/vixel/) |
-| [**workspace-storage-guard**](https://github.com/TonPC64/workspace-storage-guard) | Shared low-disk-space guard for Hermes Agent, Claude Code, GitHub Copilot CLI, and Codex | Python | [Repo](https://github.com/TonPC64/workspace-storage-guard) |
+| [**wsg**](https://github.com/TonPC64/wsg) | Local low-disk-space guard (MCP server, CLI, agent hooks, native desktop app & macOS widget) for Claude Code, Codex, Copilot CLI, Hermes Agent, and Antigravity | Python / Rust | [PyPI](https://pypi.org/project/wsg-mcp/) · [Releases](https://github.com/TonPC64/wsg/releases) |
 | [**agent-bridge**](https://github.com/TonPC64/agent-bridge) | MCP bridge for remote A2A and local ACP agents, with an optional activity dashboard | Python | [Demo](https://tonpc64.github.io/agent-bridge/) |
 | [**ai-desktop-widgets**](https://github.com/TonPC64/ai-desktop-widgets) | Always-on AI burn rate on your desktop — token bars, quota clocks, and a desk pet | JavaScript | [Repo](https://github.com/TonPC64/ai-desktop-widgets) |
 | [**go-automate-api-spec**](https://github.com/TonPC64/go-automate-api-spec) | Automated API specification generation & publishing workflow with GitHub Actions | Go | [Demo](https://tonpc64.github.io/go-automate-api-spec/) |
